@@ -1,0 +1,5 @@
+﻿NLevy = {
+	MIN_SIZE = 0 # minimum number of cohorts raised as levy
+}
+
+
